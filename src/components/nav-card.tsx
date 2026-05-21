@@ -46,8 +46,8 @@ const list = [
 	{
 		icon: ShareOutlineSVG,
 		iconActive: ShareFilledSVG,
-		label: '推荐分享',
-		href: '/share'
+		label: '资源导航',
+		href: '/links'
 	},
 	{
 		icon: WebsiteOutlineSVG,
