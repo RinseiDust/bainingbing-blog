@@ -1,12 +1,12 @@
 @theme {
-	--color-primary: #334f52;
-	--color-secondary: #7b888e;
-	--color-brand-secondary: #1fc9e7;
-	--color-bg: #eeeeee;
-	--color-border: #fff;
-	--color-brand: #35bfab;
-	--color-card: #ffffff66;
-	--color-article: #ffffffcc;
+	--color-primary: #2d1b4e;
+	--color-secondary: #6d6d8a;
+	--color-brand-secondary: #c8956c;
+	--color-bg: #ede4f5;
+	--color-border: #ffffff;
+	--color-brand: #7c3aed;
+	--color-card: #ffffffb3;
+	--color-article: #ffffffd9;
 
 	--font-averia: 'Averia Gruesa Libre', sans-serif;
 	--font-sans:

@@ -1,23 +1,23 @@
 {
 	"meta": {
-		"title": "YYsuni",
-		"description": "YYsuni 的个人博客，记录前端开发、探索、笔记。前端 UI 更新代码仓库。",
-		"username": "Suni"
+		"title": "白凝冰",
+		"description": "浙大机械⚙️ / 机器人🤖 / 棒球⚾ / 二次元🎬 — 一个本科生的数字花园，记录学习、生活与探索。",
+		"username": "白凝冰"
 	},
 	"theme": {
-		"colorBrand": "#2fcbe7",
-		"colorPrimary": "#5B423F",
-		"colorSecondary": "#8b7667",
-		"colorBrandSecondary": "#eec25e",
-		"colorBg": "#d4e8f3",
+		"colorBrand": "#7c3aed",
+		"colorPrimary": "#2d1b4e",
+		"colorSecondary": "#6d6d8a",
+		"colorBrandSecondary": "#c8956c",
+		"colorBg": "#ede4f5",
 		"colorBorder": "#ffffff",
-		"colorCard": "#ffffff99",
-		"colorArticle": "#ffffffcc"
+		"colorCard": "#ffffffb3",
+		"colorArticle": "#ffffffd9"
 	},
 	"backgroundColors": [
-		"#f7da3987",
-		"#8fdbe9",
-		"#fffef8"
+		"#c084fc66",
+		"#a78bfa",
+		"#ede4f5"
 	],
 	"artImages": [
 		{
@@ -45,26 +45,40 @@
 		{
 			"id": "github",
 			"type": "github",
-			"value": "https://github.com/yysuni",
-			"label": "Github",
+			"value": "https://github.com/RinseiDust",
+			"label": "GitHub",
+			"order": 1
+		},
+		{
+			"id": "bilibili",
+			"type": "bilibili",
+			"value": "https://space.bilibili.com/1016018916",
+			"label": "B站",
+			"order": 2
+		},
+		{
+			"id": "zhihu",
+			"type": "zhihu",
+			"value": "https://www.zhihu.com/people/0275531208b74e93c6bbc82fd99617c8",
+			"label": "知乎",
 			"order": 3
 		},
 		{
-			"id": "juejin",
-			"type": "juejin",
-			"value": "https://juejin.cn/user/2427311675422382",
-			"label": "稀土掘金",
-			"order": 2
+			"id": "csdn",
+			"type": "link",
+			"value": "https://blog.csdn.net/2502_93457452",
+			"label": "CSDN",
+			"order": 4
 		},
 		{
 			"id": "email",
 			"type": "email",
-			"value": "yysuni1001@gmail.com",
+			"value": "2926708798@qq.com",
 			"label": "",
-			"order": 1
+			"order": 5
 		}
 	],
-	"clockShowSeconds": false,
+	"clockShowSeconds": true,
 	"summaryInContent": false,
 	"isCachePem": false,
 	"hideEditButton": false,
